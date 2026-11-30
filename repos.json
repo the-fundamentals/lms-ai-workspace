@@ -1,0 +1,30 @@
+{
+  "org": "the-fundamentals",
+  "repos": [
+    {
+      "name": "lms-core-api",
+      "branch": "main",
+      "url": "https://github.com/the-fundamentals/lms-core-api"
+    },
+    {
+      "name": "lms-web-management",
+      "branch": "main",
+      "url": "https://github.com/the-fundamentals/lms-web-management"
+    },
+    {
+      "name": "lms-terraform-iac",
+      "branch": "main",
+      "url": "https://github.com/the-fundamentals/lms-terraform-iac"
+    },
+    {
+      "name": "lms-bootstrap-iac",
+      "branch": "main",
+      "url": "https://github.com/the-fundamentals/lms-bootstrap-iac"
+    },
+    {
+      "name": "lms-serverless-functions",
+      "branch": "main",
+      "url": "https://github.com/the-fundamentals/lms-serverless-functions"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "folders": [
+    {
+      "path": "."
+    },
+    {
+      "path": "lms-core-api"
+    },
+    {
+      "path": "lms-web-management"
+    },
+    {
+      "path": "lms-terraform-iac"
+    },
+    {
+      "path": "lms-bootstrap-iac"
+    },
+    {
+      "path": "lms-serverless-functions"
+    }
+  ]
+}
