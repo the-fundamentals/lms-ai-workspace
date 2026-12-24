@@ -18,5 +18,9 @@
     {
       "path": "lms-serverless-functions"
     }
-  ]
+  ],
+  "settings": {
+    "java.compile.nullAnalysis.mode": "automatic",
+    "editor.fontFamily": "'JetBrainsMono NF', Consolas, 'Courier New', monospace"
+  }
 }
