@@ -38,3 +38,6 @@ aidlc/diagnostics/
 /lms-bootstrap-iac/
 /lms-serverless-functions/
 # <<< aidlc workspace-sync managed <<<
+
+# IDE settings
+.idea/

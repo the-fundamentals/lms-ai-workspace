@@ -11,9 +11,9 @@
 
 ## Way of Working
 
-<!-- Project-specific specialisation. Example: -->
-<!-- This monorepo requires package-scoped branch names and a package owner -->
-<!-- review in addition to the team's normal merge policy. -->
+- This workspace is a multi-repo layout: the root repo tracks only AI-DLC records; each child repo (`lms-core-api`, `lms-web-management`, `lms-terraform-iac`, `lms-bootstrap-iac`, `lms-serverless-functions`) has its own git history and `origin` under the `the-fundamentals` GitHub org. `repos.json` is the source of truth for the list.
+- Cross-repo changes (for example an API deploy change plus the Terraform change it depends on) are made on matching branches and merged together.
+- Commits stay scoped: tooling or IDE files are never mixed into a feature commit.
 
 ## Walking Skeleton
 
@@ -23,7 +23,9 @@
 
 ## Testing Posture
 
-<!-- Project-specific specialisation. -->
+- `lms-web-management`: Vitest (`bun run test`; never bare `bun test`).
+- `lms-core-api`: JUnit via Gradle.
+- Terraform repos: `terraform fmt -check -recursive`, `terraform init -backend=false -input=false` and `terraform validate` must pass.
 
 ## Guard Policy
 
@@ -31,15 +33,23 @@
 
 ## Deployment
 
-<!-- Project-specific specialisation. -->
+- Target is AWS. `lms-core-api` is built into a Docker image by GitHub Actions and run on EC2 (`docker run --env-file /etc/lms/app.env`, plus `/etc/lms/db.env` for DB credentials).
+- DB secrets live in SSM Parameter Store, not in repo files or workflow YAML.
+- Infrastructure is Terraform: `lms-bootstrap-iac` for the account bootstrap, `lms-terraform-iac` for the LMS stack.
 
 ## Code Style
 
-<!-- Project-specific specialisation. -->
+- Java (`lms-core-api`): Spotless with google-java-format 1.35.0.
+- TypeScript (`lms-web-management`): Biome plus ESLint (`bun run lint`).
+- Terraform: `terraform fmt`.
+- Every repo runs `lefthook` with a `betterleaks` secret scan on pre-commit (versions pinned in each `mise.toml`).
 
 ## Tech Stack
 
-<!-- Technology choices locked for this project. -->
+- **Backend** (`lms-core-api`): Java 25 (Temurin), Spring Boot 4.1, Gradle (Kotlin DSL), OpenAPI-first (`openapi/openapi.yml`, generated with openapi-generator), Postgres.
+- **Frontend** (`lms-web-management`): React 19, TypeScript 6, Vite 8, Tailwind CSS 4, Vitest, Bun as package manager. API client generated from `openapi.yml` (openapi-ts).
+- **Infrastructure**: AWS, Terraform, EC2 with Docker, SSM Parameter Store for secrets.
+- **Tooling**: mise for tool versions, lefthook for git hooks, betterleaks for secret scanning.
 
 ## Decided
 
