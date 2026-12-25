@@ -20,6 +20,13 @@
     }
   ],
   "settings": {
+    "files.exclude": {
+      "lms-core-api": true,
+      "lms-web-management": true,
+      "lms-terraform-iac": true,
+      "lms-bootstrap-iac": true,
+      "lms-serverless-functions": true
+    },
     "java.compile.nullAnalysis.mode": "automatic",
     "editor.fontFamily": "'JetBrainsMono NF', Consolas, 'Courier New', monospace"
   }
