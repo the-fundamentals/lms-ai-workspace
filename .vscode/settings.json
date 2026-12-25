@@ -1,0 +1,233 @@
+{
+    "chat.byokUtilityModelDefault": "mainAgent",
+    "editor.smoothScrolling": true,
+    "workbench.list.smoothScrolling": true,
+    "terminal.integrated.smoothScrolling": true,
+    "workbench.iconTheme": "vira-icons-graphene",
+    "agents.voice.enabled": true,
+    "agents.voice.liveTranscript": true,
+    "json.schemaDownload.trustedDomains": {
+        "https://developer.microsoft.com/json-schemas/": true,
+        "https://json-schema.org/": true,
+        "https://json.schemastore.org/": true,
+        "https://raw.githubusercontent.com": true,
+        "https://raw.githubusercontent.com/devcontainers/spec/": true,
+        "https://raw.githubusercontent.com/microsoft/vscode/": true,
+        "https://schemastore.azurewebsites.net/": true,
+        "https://spec.openapis.org/": true,
+        "https://www.schemastore.org/": true
+    },
+    "claudeCode.newLook": true,
+    "claudeCode.hideOnboarding": true,
+    "workbench.colorTheme": "GitHub Dark Default",
+    "chat.titleBar.openInAgentsWindow.enabled": false,
+    "workbench.experimental.share.enabled": true,
+    "workbench.browser.showInTitleBar": true,
+    "editor.fontFamily": "'JetBrainsMono NF', Consolas, 'Courier New', monospace",
+    "editor.fontLigatures": true,
+    "files.autoSave": "onFocusChange",
+    "redhat.telemetry.enabled": false,
+    "editor.cursorSmoothCaretAnimation": "explicit",
+    "editor.cursorBlinking": "smooth",
+    "editor.cursorWidth": 3,
+    "chat.disableAIFeatures": true,
+    "github.copilot.enable": {
+        "*": false
+    },
+    "editor.tokenColorCustomizations": {
+        "[GitHub Dark Default]": {
+            "textMateRules": [
+                {
+                    "scope": [
+                        "source.java",
+                        "source.java entity.name",
+                        "source.java storage.type",
+                        "source.java storage.type.generic.java",
+                        "source.java storage.type.object.array.java",
+                        "source.java storage.modifier.import.java",
+                        "source.java storage.modifier.package.java",
+                        "source.java variable",
+                        "source.java support",
+                        "source.java constant.other",
+                        "source.java punctuation",
+                        "source.java keyword.operator"
+                    ],
+                    "settings": {
+                        "foreground": "#BCBEC4"
+                    }
+                },
+                {
+                    "scope": [
+                        "source.java keyword",
+                        "source.java keyword.operator.instanceof",
+                        "source.java storage.modifier",
+                        "source.java storage.type.primitive",
+                        "source.java storage.type.primitive.array.java",
+                        "source.java variable.language",
+                        "source.java constant.language",
+                        "source.java punctuation.terminator",
+                        "source.java punctuation.separator.comma"
+                    ],
+                    "settings": {
+                        "foreground": "#CF8E6D"
+                    }
+                },
+                {
+                    "scope": [
+                        "source.java storage.modifier.import.java",
+                        "source.java storage.modifier.package.java"
+                    ],
+                    "settings": {
+                        "foreground": "#BCBEC4"
+                    }
+                },
+                {
+                    "scope": [
+                        "source.java storage.type.annotation",
+                        "source.java punctuation.definition.annotation"
+                    ],
+                    "settings": {
+                        "foreground": "#B3AE60"
+                    }
+                },
+                {
+                    "scope": [
+                        "source.java meta.definition.variable variable.other.definition",
+                        "source.java variable.other.object.property"
+                    ],
+                    "settings": {
+                        "foreground": "#C77DBB"
+                    }
+                },
+                {
+                    "scope": [
+                        "source.java meta.method.identifier entity.name.function"
+                    ],
+                    "settings": {
+                        "foreground": "#56A8F5"
+                    }
+                },
+                {
+                    "scope": [
+                        "source.java string",
+                        "source.java string punctuation"
+                    ],
+                    "settings": {
+                        "foreground": "#6AAB73"
+                    }
+                },
+                {
+                    "scope": [
+                        "source.java constant.numeric"
+                    ],
+                    "settings": {
+                        "foreground": "#2AACB8"
+                    }
+                },
+                {
+                    "scope": [
+                        "source.java comment",
+                        "source.java comment punctuation"
+                    ],
+                    "settings": {
+                        "foreground": "#7A7E85",
+                        "fontStyle": ""
+                    }
+                },
+                {
+                    "scope": [
+                        "storage.type.annotation.java",
+                        "punctuation.definition.annotation.java"
+                    ],
+                    "settings": {
+                        "foreground": "#B3AE60"
+                    }
+                }
+            ]
+        }
+    },
+    "editor.semanticTokenColorCustomizations": {
+        "[GitHub Dark Default]": {
+            "enabled": true,
+            "rules": {
+                "namespace:java": "#BCBEC4",
+                "class:java": "#BCBEC4",
+                "interface:java": "#BCBEC4",
+                "enum:java": "#BCBEC4",
+                "record:java": "#BCBEC4",
+                "typeParameter:java": "#16BAAC",
+                "method:java": "#BCBEC4",
+                "method.declaration:java": "#56A8F5",
+                "variable:java": "#BCBEC4",
+                "parameter:java": "#BCBEC4",
+                "property:java": "#C77DBB",
+                "property.static:java": {
+                    "foreground": "#C77DBB",
+                    "italic": true
+                },
+                "method.static:java": {
+                    "italic": true
+                },
+                "enumMember:java": {
+                    "foreground": "#C77DBB",
+                    "italic": true
+                },
+                "annotation:java": {
+                    "foreground": "#B3AE60"
+                },
+                "annotationMember:java": "#BCBEC4",
+                "modifier:java": "#CF8E6D",
+                "keyword:java": "#CF8E6D",
+                "annotation.importDeclaration:java": {
+                    "foreground": "#B3AE60"
+                },
+                "annotation.public:java": {
+                    "foreground": "#B3AE60"
+                }
+            }
+        }
+    },
+    "workbench.colorCustomizations": {
+        "[GitHub Dark Default]": {
+            "editor.foreground": "#BCBEC4",
+            "editorLineNumber.foreground": "#4B5059",
+            "editorLineNumber.activeForeground": "#A1A3AB",
+            "list.warningForeground": "#E6EDF3",
+            "editorStickyScroll.background": "#161B22",
+            "editorStickyScrollHover.background": "#1F2630",
+            "editorStickyScroll.border": "#30363D"
+        }
+    },
+    "[java]": {
+        "editor.bracketPairColorization.enabled": false,
+        "editor.guides.bracketPairs": false
+    },
+    "diffEditor.ignoreTrimWhitespace": false,
+    "vsicons.associations.folderDefault.root_folder": {
+        "icon": "root_workspace",
+        "format": "svg"
+    },
+    "workbench.productIconTheme": "viraUIIcons",
+    "workbench.activityBar.compact": true,
+    "workbench.tips.enabled": false,
+    "workbench.tree.indent": 12,
+    "workbench.tree.stickyScrollMaxItemCount": 1,
+    "workbench.view.showQuietly": {
+        "workbench.panel.output": false
+    },
+    "breadcrumbs.showArrays": false,
+    "breadcrumbs.showBooleans": false,
+    "breadcrumbs.showClasses": false,
+    "breadcrumbs.enabled": false,
+    "workbench.editor.decorations.badges": false,
+    "workbench.editor.openLinksInModalOnMiddleClick": true,
+    "workbench.editor.pinnedTabsOnSeparateRow": true,
+    "workbench.editor.wrapTabs": true,
+    "workbench.editor.experimental.emptyEditorHintActions": false,
+    "explorer.decorations.badges": false,
+    "explorer.incrementalNaming": "smart",
+    "scm.defaultViewMode": "tree",
+    "workbench.notifications.position": "top-right",
+    "workbench.sideBar.location": "right",
+    "workbench.secondarySideBar.showLabels": false
+}
