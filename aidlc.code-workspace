@@ -28,6 +28,24 @@
       "lms-serverless-functions": true
     },
     "java.compile.nullAnalysis.mode": "automatic",
-    "editor.fontFamily": "'JetBrainsMono NF', Consolas, 'Courier New', monospace"
+    "editor.fontFamily": "'JetBrainsMono NF', Consolas, 'Courier New', monospace",
+    "[terraform]": {
+      "editor.defaultFormatter": "hashicorp.terraform",
+      "editor.formatOnSave": true
+    },
+    "[terraform-vars]": {
+      "editor.defaultFormatter": "hashicorp.terraform",
+      "editor.formatOnSave": true
+    },
+    "editor.tokenColorCustomizations": {
+      "textMateRules": [
+        {
+          "scope": "source.github-actions-workflow string.unquoted.block.yaml",
+          "settings": {
+            "foreground": "#BCBEC4"
+          }
+        }
+      ]
+    }
   }
 }
